@@ -78,7 +78,6 @@ def build_household_situation(
                     "max": axis_max,
                     "count": count,
                     "period": year_str,
-                    "target": "person",
                 },
             ],
         ]
