@@ -72,7 +72,7 @@ beforeEach(() => {
       return Promise.resolve({ ok: true, text: () => Promise.resolve(mockIncomeBracketsCSV) });
     }
     return Promise.resolve({ ok: false, status: 404 });
-  }) as typeof fetch;
+  }) as unknown as typeof fetch;
 });
 
 // Mock ResizeObserver for Recharts
